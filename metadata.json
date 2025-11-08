@@ -1,0 +1,4 @@
+{
+  "name": "AI Subtitle & Voice Generator",
+  "description": "An AI-powered application to generate subtitles from audio files and create speech from text. Upload an audio file to get an SRT subtitle file, or type text to generate spoken audio."
+}
